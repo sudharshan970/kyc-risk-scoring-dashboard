@@ -6,7 +6,7 @@ A modern AI-powered **KYC (Know Your Customer) Risk Scoring Dashboard** built us
 
 # 🚀 Live Dashboard
 
-👉 [Open Dashboard](https://your-streamlit-link.streamlit.app)
+👉 [Open Dashboard](https://bank-marketing-prediction-system-ludap2rbieawuwnxvcavdu.streamlit.app/)
 
 > Replace the above link with your deployed Streamlit URL.
 
