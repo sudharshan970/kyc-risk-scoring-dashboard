@@ -1,0 +1,14 @@
+Metric,Value
+Total Customers,500.0
+Approved,49.0
+Review Required,183.0
+Escalated,217.0
+Rejected,51.0
+High Risk,263.0
+Medium Risk,185.0
+Low Risk,52.0
+PAN Valid,394.0
+GST Valid,307.0
+Docs Complete,314.0
+Avg Risk Score,68.1
+EDD Required,268.0

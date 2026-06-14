@@ -1,0 +1,264 @@
+customer_id,customer_name,country,country_risk,risk_score,risk_category,kyc_status,due_diligence_level,pan_valid,gst_valid,docs_complete,kyc_flags,priority,assigned_analyst,review_deadline
+CUS00001,"Choudhury, Bakshi and Maharaj",Norway,Low,80,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: AB12345678; Invalid GST format,P1 - Critical,Sneha Sarin,2023-03-24
+CUS00002,"Sami, Oak and Mall",Canada,Low,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Yamini Gopal,2023-07-18
+CUS00005,Chand-Batta,Ukraine,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: 1234ABCDEF; Invalid GST format,P1 - Critical,Irya Vora,2022-10-11
+CUS00006,Tripathi Inc,Norway,Low,95,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Champak Walia,2022-02-04
+CUS00007,"Soman, Gandhi and Lanka",Myanmar,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Victor Wali,2025-01-14
+CUS00010,Srivastava-Kala,Afghanistan,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Panini Jain,2023-02-13
+CUS00011,"Sood, Thakkar and Wali",Indonesia,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: 1234ABCDEF; Invalid GST format,P1 - Critical,Chandran Rattan,2022-01-31
+CUS00013,Mittal-Wadhwa,Ethiopia,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country,P2 - High,Vamakshi Sidhu,2023-07-17
+CUS00014,De-Lala,Cambodia,Medium,95,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: AB12345678; Invalid GST format,P1 - Critical,Laban Mital,2022-09-29
+CUS00016,Boase-Mallick,Yemen,High,68,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Sathvik Bhavsar,2022-11-27
+CUS00017,Venkatesh PLC,Netherlands,Low,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (3),P2 - High,Nirja Dey,2023-11-26
+CUS00022,Mahajan Group,Russia,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Anya Dey,2022-08-07
+CUS00029,Sastry-Oak,North Korea,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country,P2 - High,Mitesh Bobal,2024-10-09
+CUS00030,Mishra-Sanghvi,UK,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Anita Baria,2022-07-18
+CUS00032,"Baral, Sankaran and Naidu",Myanmar,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Pooja Ganguly,2022-05-05
+CUS00036,Gulati-Khare,Nigeria,Medium,93,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,GST missing,P2 - High,Dakshesh Cheema,2022-02-23
+CUS00037,Singh LLC,Russia,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Anya Krishnamurthy,2022-09-12
+CUS00038,Sankar-Dhingra,Syria,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Oni Krishnamurthy,2023-05-04
+CUS00039,"Mistry, Samra and Krishna",UAE,Low,68,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Fiyaz Arya,2022-01-23
+CUS00041,Merchant-Nigam,Netherlands,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Timothy Saraf,2024-10-06
+CUS00044,"Johal, Kalita and Kaul",Egypt,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Hritik Chaudhari,2023-09-21
+CUS00047,Chand Inc,Cambodia,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,PAN missing; Invalid GST format,P1 - Critical,Idika Sarraf,2024-01-31
+CUS00048,Palla PLC,Sudan,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country,P2 - High,Baljiwan Rastogi,2024-05-27
+CUS00050,Sani-Choudhry,Japan,Low,83,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: AB12345678; Invalid GST format,P1 - Critical,Arjun Narasimhan,2023-03-19
+CUS00053,Sen-Naidu,Ethiopia,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Hemangini Pandey,2022-08-08
+CUS00055,"Ben, Natt and Bhatti",China,Medium,86,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; GST missing,P2 - High,Ekta Shanker,2022-09-12
+CUS00057,"Sarma, Bassi and Roy",Iran,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Nandini Pall,2023-08-13
+CUS00060,Shankar-Bhatnagar,Sri Lanka,Medium,77,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Edhitha Mohan,2023-01-02
+CUS00061,Ram LLC,France,Low,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: XXXXX000X; GST missing,P1 - Critical,Gautam Ravi,2024-06-24
+CUS00062,Barman LLC,Cuba,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Widisha Grewal,2022-07-04
+CUS00063,"Loke, Butala and Samra",Cuba,High,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Samaksh Lanka,2024-12-25
+CUS00066,Dugar-Ghosh,UAE,Low,85,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format,P1 - Critical,Ekantika Babu,2022-12-06
+CUS00067,"Borah, Dass and Nadig",Nigeria,Medium,66,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Ranveer Mukherjee,2022-10-25
+CUS00068,Maharaj and Sons,Libya,High,77,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Pranav Rao,2022-07-04
+CUS00072,Raju PLC,China,Medium,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Mekhala Deol,2023-10-16
+CUS00073,Narang PLC,Afghanistan,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Hemang Memon,2023-07-29
+CUS00074,Viswanathan Ltd,Nigeria,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Ekiya Kar,2023-09-17
+CUS00075,Murthy-Ghose,Kenya,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: XXXXX000X; Invalid GST format,P1 - Critical,Banjeet Korpal,2022-04-28
+CUS00076,Mannan Inc,Netherlands,Low,87,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,GST missing; Multiple docs missing (4),P2 - High,Anusha Bal,2025-01-18
+CUS00077,Sachdev LLC,Denmark,Low,85,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Udarsh Kanda,2023-09-02
+CUS00078,Mann Inc,USA,Low,90,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format,P1 - Critical,Upkaar Sarraf,2022-11-19
+CUS00079,Varma-Narang,Sweden,Low,82,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Maanav Arora,2022-10-17
+CUS00088,Jani-Prabhakar,UK,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; GST missing,P2 - High,Gopal Tripathi,2024-11-22
+CUS00090,"Sabharwal, Arora and Badal",Yemen,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (3),P2 - High,Ijaya Kapur,2024-09-21
+CUS00091,"Buch, Balay and Chander",UAE,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Amruta Bera,2022-08-13
+CUS00092,"Bali, Gola and Murty",Iran,High,97,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Raksha Tank,2023-08-12
+CUS00093,"Ranganathan, Narain and Balan",India,Low,93,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (4),P2 - High,Dhruv Garg,2022-08-23
+CUS00094,Morar Group,UAE,Low,90,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Saumya Bhandari,2023-02-24
+CUS00095,Kibe PLC,Kazakhstan,Medium,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Vansha Divan,2022-05-22
+CUS00098,"Bansal, Parsa and Yadav",Cambodia,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; Multiple docs missing (3),P2 - High,Raagini Deol,2022-11-01
+CUS00099,"Tella, Dora and Pai",Sri Lanka,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Tanveer Seth,2023-04-22
+CUS00103,Murty Group,Indonesia,Medium,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Ishita Dar,2023-02-07
+CUS00104,"Mani, Ganguly and Shankar",Australia,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,None,P2 - High,Devansh Wagle,2022-11-23
+CUS00105,Dewan and Sons,Libya,High,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Neel Hayer,2024-10-15
+CUS00106,"Sachdeva, Prashad and Seth",India,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Praneel Golla,2024-05-16
+CUS00107,"Sundaram, Oza and Bava",Norway,Low,71,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Warda Dar,2024-12-24
+CUS00109,Devan-Raja,Sri Lanka,Medium,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Lila Reddy,2023-10-18
+CUS00114,Chauhan-D’Alia,Nepal,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,GST missing; Multiple docs missing (4),P2 - High,Qarin Lad,2023-11-11
+CUS00116,Ahuja Group,Myanmar,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country,P2 - High,Finn Nori,2024-04-16
+CUS00119,Balasubramanian Group,UK,Low,88,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Kashvi Chandran,2023-03-12
+CUS00121,Srinivas-Bhat,Nigeria,Medium,85,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format,P2 - High,Aayush Narain,2023-01-20
+CUS00122,"Kanda, Balan and Mand",Yemen,High,66,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Damini Bala,2023-04-12
+CUS00125,"Bali, Gopal and Nadkarni",Belarus,High,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Hemani Chatterjee,2023-07-16
+CUS00127,Dyal-Borde,Yemen,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (3),P2 - High,Peter Tripathi,2023-08-06
+CUS00128,Bhagat LLC,Sweden,Low,85,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: AB12345678; Invalid GST format,P1 - Critical,Sai Balasubramanian,2023-04-09
+CUS00131,"Nanda, Majumdar and Venkatesh",Russia,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Zarna Ganesh,2023-01-02
+CUS00134,Bedi-Patel,Canada,Low,85,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Sara Dada,2022-06-30
+CUS00135,Bawa-Gaba,Venezuela,High,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Hamsini Koshy,2022-04-13
+CUS00136,Shukla LLC,Egypt,Medium,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Lohit Khatri,2024-02-14
+CUS00138,"Nayak, Chakraborty and Kapadia",Switzerland,Low,88,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Ishita Bhargava,2024-04-16
+CUS00139,Devan and Sons,Venezuela,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: 1234ABCDEF; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Hardik Venkatesh,2022-06-02
+CUS00140,Sanghvi-Sood,Sweden,Low,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Ekani Vyas,2022-10-03
+CUS00141,Misra LLC,Egypt,Medium,68,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Sai Mandal,2022-11-08
+CUS00142,"Kumer, Warrior and Bava",Switzerland,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Krishna Sem,2022-06-11
+CUS00143,"Dalal, Mandal and Comar",Vietnam,Medium,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,GST missing,P2 - High,Brinda Sandhu,2024-07-17
+CUS00146,Balakrishnan-De,Germany,Low,97,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Hemang Nagy,2022-11-01
+CUS00147,"Rajan, Dixit and Bhagat",Kenya,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format,P1 - Critical,Lopa Mohan,2023-02-17
+CUS00149,"Sethi, Comar and Chatterjee",Sudan,High,92,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Raghav Chakraborty,2023-04-26
+CUS00150,Sachdeva Inc,Somalia,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Oscar Murthy,2023-11-19
+CUS00153,"Mani, Batta and Raj",Syria,High,88,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Charles Saraf,2024-09-24
+CUS00155,Tiwari and Sons,China,Medium,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,None,P2 - High,Tanish Chaudhary,2022-11-24
+CUS00157,"Saran, Bora and Dube",Pakistan,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Elijah Jani,2024-04-28
+CUS00158,Bhatnagar Ltd,India,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Samuel Aurora,2022-08-10
+CUS00160,"Bhavsar, Krishna and Chaudhari",Denmark,Low,95,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Bina Agrawal,2024-08-25
+CUS00162,"Balasubramanian, Ravel and Kala",Sweden,Low,83,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Vedant Prabhu,2024-08-15
+CUS00163,Dhingra Ltd,Pakistan,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Chaitanya Dugal,2023-05-28
+CUS00165,Pathak PLC,Iran,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Dayita Jayaraman,2023-11-10
+CUS00166,Gole-Varughese,Ethiopia,High,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Nimrat Anne,2024-08-07
+CUS00168,Wagle Group,North Korea,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Ranveer Sura,2023-12-07
+CUS00172,"Rana, Ravi and Iyer",Switzerland,Low,87,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; GST missing,P2 - High,Nathan Suresh,2022-09-11
+CUS00173,Yogi-Krishna,Libya,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Qadim Yadav,2022-12-24
+CUS00175,Tailor PLC,Sweden,Low,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format; Multiple docs missing (4),P1 - Critical,Bhavani Yadav,2024-02-17
+CUS00176,Dara-Vasa,China,Medium,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,None,P2 - High,Bhavani Lal,2022-05-12
+CUS00178,Batta-Rao,Somalia,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),True,False,False,GST missing; FATF/Sanctions listed country; Multiple docs missing (4),P1 - Critical,Gabriel Tank,2023-11-11
+CUS00180,Saxena-Patil,Turkey,Medium,95,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; GST missing,P2 - High,Upasna Srinivas,2024-11-17
+CUS00182,"Walla, Mukherjee and Palan",China,Medium,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Lipika Gour,2023-01-10
+CUS00184,Mann Inc,France,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Kamala Sarma,2023-04-23
+CUS00189,Sengupta LLC,Bangladesh,Medium,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Turvi Iyer,2022-08-27
+CUS00192,"Parmar, Shanker and Sane",Bangladesh,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (5),P2 - High,Umang Gour,2023-06-29
+CUS00194,Devi LLC,Nigeria,Medium,83,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Ridhi Boase,2022-07-07
+CUS00198,Chada Inc,Sri Lanka,Medium,78,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Omkaar Nagy,2022-09-23
+CUS00200,Grewal and Sons,Netherlands,Low,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; Multiple docs missing (5),P2 - High,Vivaan Ahuja,2022-10-23
+CUS00201,Ramaswamy-Devan,UAE,Low,73,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Aarush Bhardwaj,2022-01-18
+CUS00204,"Suri, Nair and Shankar",Somalia,High,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Libni Mandal,2022-05-17
+CUS00206,Setty PLC,France,Low,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,PAN missing; Invalid GST format,P1 - Critical,Zashil Pai,2022-11-19
+CUS00207,"Doctor, Gaba and Dhillon",China,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (4),P2 - High,Varenya Dua,2024-05-09
+CUS00215,Iyer-Hans,Belarus,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (4),P2 - High,Nidra Sama,2023-05-07
+CUS00216,Bobal LLC,UAE,Low,71,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: XXXXX000X; Invalid GST format,P1 - Critical,Triveni Sethi,2024-03-09
+CUS00218,Mandal LLC,North Korea,High,87,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Geetika Nanda,2023-09-05
+CUS00219,Oommen-Keer,Bangladesh,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Kiaan Wagle,2022-07-01
+CUS00221,Manda Inc,Japan,Low,96,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Robert Patla,2024-05-28
+CUS00226,Khanna-Sarraf,Cuba,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Ryan Kalla,2022-05-31
+CUS00227,Raja-Mutti,India,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Naksh Rajagopalan,2022-06-29
+CUS00228,Sabharwal Inc,Somalia,High,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Pranit Savant,2023-01-12
+CUS00229,Menon-Sibal,Somalia,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (4),P2 - High,Samuel Raju,2024-02-28
+CUS00230,Dhawan PLC,Afghanistan,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Anjali Dugal,2023-07-30
+CUS00231,"Swaminathan, Sridhar and Sarin",Somalia,High,77,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Rudra Dora,2022-07-25
+CUS00232,Halder-Mistry,Russia,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Edhitha Sidhu,2024-11-10
+CUS00234,Garde-Bhatt,Sudan,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Balendra Chatterjee,2024-05-30
+CUS00235,Ganguly-Pingle,Russia,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Frederick Bail,2023-09-17
+CUS00237,Hari Inc,Afghanistan,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country,P2 - High,Dhriti Parikh,2022-06-10
+CUS00240,Sabharwal PLC,UAE,Low,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (3),P2 - High,Sanya Soman,2025-01-14
+CUS00241,Srinivas-Chaudhari,Australia,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Parth Mann,2023-05-12
+CUS00242,Prabhakar Ltd,Myanmar,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Harrison Dutta,2023-01-31
+CUS00244,Sethi-Sunder,Belarus,High,78,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Nimrat Dutt,2023-10-12
+CUS00247,Pingle-Gour,Singapore,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Balveer Deshmukh,2023-09-04
+CUS00250,Gade-Samra,Kenya,Medium,82,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Ridhi Gopal,2024-12-28
+CUS00251,Mann-Swaminathan,Cuba,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country,P2 - High,Anmol Swamy,2023-04-10
+CUS00256,"Panchal, Balakrishnan and Chana",Singapore,Low,67,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Brinda Chacko,2023-08-18
+CUS00257,Goyal-Sarraf,Norway,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; GST missing,P2 - High,Warda Babu,2022-08-20
+CUS00259,Patla and Sons,Sweden,Low,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Rehaan Varghese,2024-08-02
+CUS00265,"Nayar, Mahajan and Bhavsar",Afghanistan,High,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Faris Natarajan,2023-05-23
+CUS00268,"Misra, Bhatt and Ray",Canada,Low,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format,P1 - Critical,Upma Rai,2022-12-24
+CUS00270,"Banerjee, Bhagat and Khatri",Sweden,Low,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,GST missing,P2 - High,Gautami Peri,2022-04-14
+CUS00271,Sachar-Natarajan,China,Medium,73,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Niharika Oommen,2022-02-06
+CUS00272,"De, Roy and Nagarajan",China,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Hiral Lal,2023-04-15
+CUS00276,"Wali, Sant and Dhar",Egypt,Medium,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Arin Dave,2024-07-02
+CUS00277,Bhagat and Sons,France,Low,95,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; GST missing,P2 - High,Xavier Borde,2024-07-28
+CUS00278,"Trivedi, Mahajan and Kala",Cambodia,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format; Multiple docs missing (5),P1 - Critical,Kashvi Bhattacharyya,2022-05-28
+CUS00281,Baria PLC,Afghanistan,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Ekavir Dugal,2024-09-01
+CUS00282,"Chokshi, Uppal and Sandal",UAE,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (3),P2 - High,Ganga Cherian,2024-11-18
+CUS00283,Grover-Kakar,France,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Daksh Dewan,2023-03-28
+CUS00284,Atwal and Sons,Philippines,Medium,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Finn Grewal,2022-08-14
+CUS00285,Sengupta PLC,Switzerland,Low,85,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; GST missing,P2 - High,Gavin Aggarwal,2022-11-05
+CUS00288,Thakur Inc,Myanmar,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Reyansh Soni,2022-03-17
+CUS00289,"Barman, Tripathi and Cheema",Kazakhstan,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: AB12345678; Invalid GST format,P1 - Critical,Warhi Grewal,2023-07-07
+CUS00290,Sachdeva-Patel,Japan,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Bhavna Bhat,2022-09-17
+CUS00291,Ramaswamy Inc,Pakistan,High,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Qasim Tripathi,2022-06-02
+CUS00296,Dalal LLC,Norway,Low,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Nicholas Rana,2024-07-26
+CUS00298,"More, Dasgupta and Chada",Nigeria,Medium,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Tejas Sandhu,2022-10-27
+CUS00299,Oak Group,Libya,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Hemani Khosla,2022-03-23
+CUS00300,"Bhardwaj, Misra and Ramakrishnan",Libya,High,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Zayan Manda,2022-11-02
+CUS00304,"Dasgupta, Pandit and Puri",Syria,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country; Multiple docs missing (3),P1 - Critical,Advik Chakrabarti,2023-12-21
+CUS00307,"Kara, Sampath and Borde",Kenya,Medium,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,GST missing,P2 - High,Varsha Prabhakar,2022-09-23
+CUS00309,Anne Group,Cambodia,Medium,85,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format,P2 - High,Ranveer Kari,2022-03-22
+CUS00310,Saxena-Grewal,Vietnam,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,PAN missing; Invalid GST format,P1 - Critical,Brijesh Pandit,2024-10-01
+CUS00311,"Bhagat, Sami and Padmanabhan",Afghanistan,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Udyati Shenoy,2022-12-29
+CUS00313,Mander and Sons,India,Low,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Sneha Dua,2023-12-15
+CUS00314,Dhawan and Sons,Kazakhstan,Medium,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Lekha Saini,2023-07-21
+CUS00315,Bhattacharyya-Ganesh,Iran,High,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Liam Nadig,2022-06-20
+CUS00317,Tank-Nadig,Syria,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,GST missing; FATF/Sanctions listed country,P2 - High,Akshay Saraf,2024-06-17
+CUS00321,Boase Group,Netherlands,Low,67,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Geetika Hora,2025-01-16
+CUS00322,Sankaran-Soman,Norway,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Widisha Ramanathan,2024-01-31
+CUS00325,Butala PLC,Myanmar,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; FATF/Sanctions listed country; Multiple docs missing (5),P1 - Critical,Rachita Saran,2024-08-05
+CUS00326,"Banerjee, Walia and Kalita",Canada,Low,90,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format,P2 - High,Vinaya Bhasin,2024-08-01
+CUS00329,"Subramaniam, Bir and Nayak",Switzerland,Low,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,PAN missing; Invalid GST format; Multiple docs missing (5),P1 - Critical,Wahab Venkataraman,2022-03-26
+CUS00330,Barad and Sons,Uzbekistan,Medium,87,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format,P2 - High,Tarak Saha,2023-08-26
+CUS00335,Kota-Edwin,Australia,Low,86,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; GST missing,P2 - High,Kala Solanki,2024-06-23
+CUS00337,Iyer Inc,Ethiopia,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; GST missing; FATF/Sanctions listed country,P1 - Critical,Omisha Koshy,2023-05-25
+CUS00338,Amble-Barman,China,Medium,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Eta Kaur,2024-04-14
+CUS00339,Aggarwal Group,Turkey,Medium,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Vamakshi Mand,2022-09-18
+CUS00340,Bumb-Pall,Myanmar,High,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Garima Hayer,2023-02-13
+CUS00341,Kohli and Sons,Syria,High,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Ekanta Karnik,2024-03-30
+CUS00342,"Raj, Sarkar and Kaul",UK,Low,95,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: XXXXX000X; GST missing,P1 - Critical,Zaid Suresh,2024-09-26
+CUS00343,Date-Venkatesh,Russia,High,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Anirudh Munshi,2024-09-11
+CUS00344,"Kale, Talwar and Manne",Indonesia,Medium,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Leena Divan,2023-05-23
+CUS00345,"Hayer, Ramesh and Chatterjee",France,Low,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; Multiple docs missing (4),P2 - High,Finn Wadhwa,2022-11-28
+CUS00347,Butala Inc,Turkey,Medium,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,GST missing,P2 - High,Shivani Ramachandran,2024-08-18
+CUS00348,"Suresh, Bhatt and Venkataraman",Vietnam,Medium,90,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Anya Dhar,2022-05-30
+CUS00350,"Parmer, Mall and Dave",Egypt,Medium,90,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Udant Aggarwal,2023-10-24
+CUS00351,Saraf-Raghavan,Netherlands,Low,97,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,PAN missing; Invalid GST format,P1 - Critical,Ishani Subramanian,2022-05-03
+CUS00354,Bhandari Inc,Yemen,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (3),P2 - High,Raghav Dara,2024-02-16
+CUS00356,"Ramesh, Kalla and Mody",Cuba,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Yuvraj Puri,2022-04-17
+CUS00358,Mane Inc,Pakistan,High,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Samarth Dhawan,2022-07-31
+CUS00359,Tella-Arya,Uzbekistan,Medium,68,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Aryan Balakrishnan,2022-09-05
+CUS00362,Swamy-Patla,Australia,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Naksh Sawhney,2023-11-15
+CUS00363,Sehgal Inc,North Korea,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Hritik Mahal,2024-06-30
+CUS00364,Mahal Ltd,Turkey,Medium,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Anya Hora,2024-02-02
+CUS00365,"Andra, Varghese and Shah",Singapore,Low,85,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Bhavani Gaba,2023-01-09
+CUS00368,Sandhu and Sons,USA,Low,82,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (5),P2 - High,Jyoti Dhar,2024-07-19
+CUS00370,Rajan-Din,Kenya,Medium,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Ekiya Randhawa,2024-07-19
+CUS00371,Golla-Sandal,India,Low,72,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Eta Banerjee,2023-10-15
+CUS00372,Datta-Gopal,Kenya,Medium,72,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Ekiya Baral,2023-12-14
+CUS00373,"Kanda, Chahal and Keer",Switzerland,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Kevin Taneja,2023-11-23
+CUS00374,Bal-Samra,Ukraine,Medium,93,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Ekansh Dey,2024-01-20
+CUS00375,"Nazareth, Sawhney and Arya",Japan,Low,93,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: 1234ABCDEF; Invalid GST format,P1 - Critical,Harsh Virk,2022-12-27
+CUS00378,Murty Group,Kazakhstan,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format,P2 - High,Nitara Oza,2022-04-09
+CUS00380,Merchant and Sons,Kenya,Medium,95,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; Multiple docs missing (3),P2 - High,Omaja Randhawa,2023-03-12
+CUS00381,"Murthy, Prakash and Chacko",Netherlands,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Gaurav Johal,2024-05-07
+CUS00384,Chanda Group,Venezuela,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Arjun Ben,2024-10-16
+CUS00385,Dora Group,Japan,Low,95,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Varenya Basak,2024-12-20
+CUS00388,Dash-Panchal,USA,Low,73,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (5),P2 - High,Ekantika Ram,2022-09-01
+CUS00389,"Sani, Khurana and Raman",Cuba,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; GST missing; FATF/Sanctions listed country,P1 - Critical,Anirudh Uppal,2022-01-22
+CUS00392,Misra Inc,Canada,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: XXXXX000X; Invalid GST format,P2 - High,Balendra Joshi,2022-08-12
+CUS00393,Devi-Kannan,Sweden,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Vyanjana Amble,2024-04-14
+CUS00395,Naidu Group,Vietnam,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Mekhala Kala,2024-11-11
+CUS00397,"Agrawal, Shenoy and Mane",Indonesia,Medium,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,None,P2 - High,Kavya Vaidya,2023-03-05
+CUS00399,Narayan-Raghavan,Cuba,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Gaurika Hayre,2024-09-25
+CUS00402,Wali-Sethi,Pakistan,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Sanaya Vala,2022-07-18
+CUS00404,Loyal Group,Canada,Low,88,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Benjamin Ram,2022-07-03
+CUS00405,"Som, Sangha and Natt",Sri Lanka,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format,P1 - Critical,Samesh Iyengar,2022-01-15
+CUS00407,Balasubramanian-Konda,Ukraine,Medium,82,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,None,P2 - High,Ubika Bhagat,2022-04-16
+CUS00409,Pandey-Acharya,Syria,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (5),P2 - High,Dayita Arora,2024-10-25
+CUS00412,Ahuja-Shere,Australia,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,None,P2 - High,Tanvi Raman,2023-05-04
+CUS00413,"Dubey, Mitra and Mukhopadhyay",Afghanistan,High,78,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Vyanjana Srinivasan,2022-05-12
+CUS00416,Palla Ltd,Venezuela,High,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Advay Mahal,2025-01-03
+CUS00417,"Pall, Raval and Bir",Ethiopia,High,98,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Chavvi Saxena,2022-03-31
+CUS00418,Balan-Ghosh,Cuba,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (4),P2 - High,Nathaniel Chatterjee,2022-08-09
+CUS00420,Dalal Group,Venezuela,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (4),P2 - High,Pallavi Pradhan,2022-02-10
+CUS00423,"Sane, Devi and D’Alia",Pakistan,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Chasmum Dhar,2024-10-16
+CUS00424,Mandal Inc,Venezuela,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (5),P2 - High,Tanmayi Jayaraman,2024-07-23
+CUS00425,"Thakur, Chawla and Bhagat",Belarus,High,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Azaan Soni,2024-12-20
+CUS00426,Bhasin LLC,Afghanistan,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Akshay Chowdhury,2023-12-28
+CUS00428,Luthra-Krishna,Sri Lanka,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Anamika Bajaj,2022-03-26
+CUS00429,Kuruvilla LLC,Japan,Low,88,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (3),P2 - High,Dev Dua,2023-05-11
+CUS00432,"Sahota, Yohannan and Dara",Nigeria,Medium,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Rachana Shroff,2022-08-07
+CUS00433,Sule-Karpe,Libya,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Parth Arya,2022-08-17
+CUS00434,Sahota LLC,Ukraine,Medium,85,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (3),P2 - High,Dev Mand,2024-11-14
+CUS00435,Pant Group,Denmark,Low,85,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,PAN missing; Invalid GST format,P1 - Critical,Varenya Jain,2022-06-03
+CUS00437,Kapur-Gara,Australia,Low,87,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (5),P2 - High,Wahab Sem,2023-09-15
+CUS00438,"Saxena, Verma and Date",Switzerland,Low,75,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format,P1 - Critical,Chaitanya Saran,2024-03-20
+CUS00439,"Murty, Barad and Sant",Sri Lanka,Medium,73,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,None,P2 - High,Vincent Batta,2024-05-03
+CUS00440,Swaminathan PLC,Ethiopia,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Januja Chakrabarti,2022-03-31
+CUS00443,Bail Group,Philippines,Medium,100,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: INVALID123; Invalid GST format,P2 - High,Ekani Palan,2023-10-05
+CUS00447,Suri PLC,Sweden,Low,90,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Jagvi Sankaran,2022-05-12
+CUS00448,Keer-Nagy,Pakistan,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format; FATF/Sanctions listed country,P1 - Critical,Zehaan Devan,2024-05-02
+CUS00449,Andra-Minhas,Iran,High,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Jagrati Shukla,2024-08-04
+CUS00451,Maharaj LLC,Kazakhstan,Medium,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Yashawini Dhillon,2023-02-04
+CUS00453,"Som, Pant and Muni",Sudan,High,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; GST missing; FATF/Sanctions listed country,P1 - Critical,Meghana Bumb,2024-08-06
+CUS00456,"Peri, Varty and Atwal",China,Medium,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: 1234ABCDEF; Invalid GST format; Multiple docs missing (4),P1 - Critical,Aachal Gala,2024-09-26
+CUS00459,Mani-Johal,Cambodia,Medium,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: 1234ABCDEF; Invalid GST format,P2 - High,Maya Kanda,2024-01-22
+CUS00460,"Cheema, Parmer and Anand",UAE,Low,100,High Risk,Rejected,Enhanced Due Diligence (EDD),False,False,False,Invalid PAN format: INVALID123; Invalid GST format,P1 - Critical,Nikita Cherian,2023-09-03
+CUS00461,"Nazareth, Subramanian and Rattan",UAE,Low,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (5),P2 - High,Sudiksha Dugal,2023-03-05
+CUS00464,Oak-Thaker,Libya,High,93,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Damini Khurana,2022-08-21
+CUS00466,Solanki-Nayak,Germany,Low,80,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,Invalid PAN format: AB12345678; Invalid GST format,P2 - High,Rayaan Bajwa,2024-04-06
+CUS00468,Warrior Inc,Sri Lanka,Medium,77,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Sarthak Grewal,2024-07-29
+CUS00469,Rattan-Bains,USA,Low,88,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (3),P2 - High,Ekalinga Kulkarni,2023-01-15
+CUS00470,"Rastogi, Golla and Mane",Singapore,Low,68,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Jagat Sami,2022-03-21
+CUS00471,"Ramachandran, Soni and Arora",Kazakhstan,Medium,80,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Neha Anne,2022-07-02
+CUS00472,Murty-Seth,Netherlands,Low,90,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format; Multiple docs missing (3),P2 - High,Hemal Rama,2022-12-19
+CUS00473,"Mann, Gokhale and Dutt",UAE,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Sathvik Modi,2023-11-16
+CUS00477,"Baral, Patla and Ratta",USA,Low,70,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Urvashi Rajagopal,2022-09-04
+CUS00479,Kurian-Kari,Singapore,Low,67,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format,P2 - High,Avi Rai,2023-03-30
+CUS00480,Gill-Sule,Belarus,High,68,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,True,FATF/Sanctions listed country,P2 - High,Vinaya Chadha,2022-08-20
+CUS00481,"Chaudhary, Narayan and Tripathi",Sweden,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,GST missing,P2 - High,Zayyan Chanda,2024-02-08
+CUS00482,Virk LLC,Nepal,Medium,97,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,False,Invalid GST format,P2 - High,Yatan Chandra,2023-04-25
+CUS00484,Sura Inc,North Korea,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Upasna Banerjee,2022-11-12
+CUS00487,Iyengar-Kale,Germany,Low,68,High Risk,Escalated,Enhanced Due Diligence (EDD),False,False,True,PAN missing; Invalid GST format,P2 - High,Kabir Bala,2024-01-07
+CUS00491,Nori Group,Ethiopia,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country,P2 - High,Zansi Swaminathan,2023-09-06
+CUS00494,Kade Inc,Syria,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,False,True,Invalid GST format; FATF/Sanctions listed country,P2 - High,Pooja Choudhary,2023-08-28
+CUS00495,Dhaliwal and Sons,Libya,High,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,FATF/Sanctions listed country; Multiple docs missing (4),P2 - High,Faraj Issac,2024-01-15
+CUS00497,Chanda Group,Germany,Low,100,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,Multiple docs missing (5),P2 - High,Lila Goda,2024-03-17
+CUS00499,"Bava, Hora and Gopal",Canada,Low,75,High Risk,Escalated,Enhanced Due Diligence (EDD),True,True,False,None,P2 - High,Udant Oak,2022-10-26
